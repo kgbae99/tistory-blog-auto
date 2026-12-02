@@ -14774,5 +14774,58 @@
     "coupang_clicks": 0,
     "adsense_impressions": 0,
     "estimated_revenue": 0.0
+  },
+  {
+    "id": 566,
+    "title": "중년을 위한 건강 영양제 추천 3종 비교와 사용 후기",
+    "keyword": "건강 영양제 추천",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "건강 영양제 추천",
+      "영양제",
+      "체중계",
+      "요가매트",
+      "홈헬스",
+      "체지방측정",
+      "중년건강",
+      "건강관리",
+      "자가측정"
+    ],
+    "coupang_products": 3,
+    "adsense_slots": 3,
+    "created_at": "2026-12-03 02:20",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
+  },
+  {
+    "id": 567,
+    "title": "유산소 운동이 체중 감량에 미치는 영향 3가지와 방법",
+    "keyword": "유산소 운동이 체중 감량에 미치는 영향 3가지",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "유산소운동",
+      "체중감량",
+      "다이어트방법",
+      "HIIT",
+      "칼로리소모",
+      "EPOC",
+      "운동루틴",
+      "체지방감소",
+      "건강검진 비용",
+      "홈트레이닝"
+    ],
+    "coupang_products": 0,
+    "adsense_slots": 3,
+    "created_at": "2026-12-03 02:22",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
   }
 ]
