@@ -1,16 +1,4 @@
 {
-  "2026-10-04": [
-    "health_05.jpg",
-    "health_20.jpg",
-    "health_23.jpg",
-    "medical_01.jpg",
-    "medical_02.jpg",
-    "medical_03.jpg",
-    "tech_04.jpg",
-    "tech_15.jpg",
-    "tech_25.jpg",
-    "tech_30.jpg"
-  ],
   "2026-10-05": [
     "food_10.jpg",
     "food_14.jpg",
@@ -780,5 +768,15 @@
     "vitamin_01.jpg",
     "vitamin_02.jpg",
     "vitamin_03.jpg"
+  ],
+  "2026-12-04": [
+    "rest_01.jpg",
+    "sleep_05.jpg",
+    "sleep_06.jpg",
+    "tech_08.jpg",
+    "tech_09.jpg",
+    "tech_23.jpg",
+    "tech_25.jpg",
+    "tech_28.jpg"
   ]
 }
