@@ -14881,5 +14881,59 @@
     "coupang_clicks": 0,
     "adsense_impressions": 0,
     "estimated_revenue": 0.0
+  },
+  {
+    "id": 570,
+    "title": "3개월 4kg 감량 비법: 건강 영양제 추천 후기",
+    "keyword": "건강 영양제 추천",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "건강 영양제 추천",
+      "영양제 후기",
+      "체중감량",
+      "홈트",
+      "체중계 추천",
+      "요가매트 추천",
+      "건강검진 비용",
+      "건강관리",
+      "쿠팡 추천",
+      "실전 루틴"
+    ],
+    "coupang_products": 3,
+    "adsense_slots": 3,
+    "created_at": "2026-12-04 19:59",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
+  },
+  {
+    "id": 571,
+    "title": "수면의 질 30% 개선한 5가지 스트레스 관리 방법",
+    "keyword": "수면의 질을 높이는 5가지 스트레스 관리 방법",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "수면의질",
+      "스트레스관리",
+      "불면증개선",
+      "수면루틴",
+      "인지행동",
+      "호흡법",
+      "이완기법",
+      "숙면방법",
+      "수면개선후기",
+      "건강과웰빙"
+    ],
+    "coupang_products": 0,
+    "adsense_slots": 3,
+    "created_at": "2026-12-04 20:00",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
   }
 ]
