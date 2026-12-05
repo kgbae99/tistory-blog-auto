@@ -1,17 +1,4 @@
 {
-  "2026-10-05": [
-    "food_10.jpg",
-    "food_14.jpg",
-    "gov_02.jpg",
-    "health_19.jpg",
-    "health_20.jpg",
-    "health_23.jpg",
-    "tech_01.jpg",
-    "tech_02.jpg",
-    "tech_03.jpg",
-    "tech_12.jpg",
-    "tech_13.jpg"
-  ],
   "2026-10-06": [
     "allergy_01.jpg",
     "allergy_02.jpg",
@@ -786,5 +773,19 @@
     "tech_27.jpg",
     "tech_28.jpg",
     "tired_01.jpg"
+  ],
+  "2026-12-05": [
+    "exercise_01.jpg",
+    "food_19.jpg",
+    "gov_02.jpg",
+    "health_08.jpg",
+    "health_12.jpg",
+    "health_14.jpg",
+    "health_17.jpg",
+    "health_18.jpg",
+    "health_19.jpg",
+    "money_02.jpg",
+    "tech_13.jpg",
+    "tech_14.jpg"
   ]
 }
