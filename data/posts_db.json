@@ -15042,5 +15042,59 @@
     "coupang_clicks": 0,
     "adsense_impressions": 0,
     "estimated_revenue": 0.0
+  },
+  {
+    "id": 576,
+    "title": "40대가 3개월에 에너지↑ 체중↓ 건강 영양제 추천 4가지",
+    "keyword": "건강 영양제 추천",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "건강 영양제 추천",
+      "영양제 고르는법",
+      "체중관리",
+      "홈트 도구",
+      "체중계 추천",
+      "요가매트 추천",
+      "중년 건강",
+      "피로개선",
+      "영양성분",
+      "건강검진 비용"
+    ],
+    "coupang_products": 3,
+    "adsense_slots": 3,
+    "created_at": "2026-12-07 12:09",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
+  },
+  {
+    "id": 577,
+    "title": "중년을 위한 비타민D와 칼슘 흡수 3가지 사실과 이유",
+    "keyword": "비타민D와 칼슘 흡수의 관계에 대한 3가지 사실",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "비타민D",
+      "칼슘흡수",
+      "골다공증예방",
+      "뼈건강",
+      "영양검사",
+      "중년건강",
+      "건강검진",
+      "영양상식",
+      "임상근거",
+      "흡수율개선"
+    ],
+    "coupang_products": 0,
+    "adsense_slots": 3,
+    "created_at": "2026-12-07 12:10",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
   }
 ]
