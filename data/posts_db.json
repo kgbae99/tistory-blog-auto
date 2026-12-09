@@ -15150,5 +15150,56 @@
     "coupang_clicks": 0,
     "adsense_impressions": 0,
     "estimated_revenue": 0.0
+  },
+  {
+    "id": 580,
+    "title": "30대 여성 3개월 변화 만든 건강 영양제 추천 5종",
+    "keyword": "건강 영양제 추천",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "건강 영양제 추천",
+      "맞춤 영양제",
+      "영양제 선택법",
+      "체중계 추천",
+      "요가매트 추천",
+      "건강관리 루틴",
+      "피로 개선 후기",
+      "홈트 도구"
+    ],
+    "coupang_products": 3,
+    "adsense_slots": 3,
+    "created_at": "2026-12-09 15:33",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
+  },
+  {
+    "id": 581,
+    "title": "3개월 변화로 본 지중해식 영양소 5가지 영향",
+    "keyword": "지중해식 식단의 영양소가 건강에 미치는 영향 5가지",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "지중해식",
+      "영양소",
+      "심혈관",
+      "체중관리",
+      "오메가3",
+      "폴리페놀",
+      "건강검진",
+      "식단실천",
+      "장건강"
+    ],
+    "coupang_products": 0,
+    "adsense_slots": 3,
+    "created_at": "2026-12-09 15:34",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
   }
 ]
