@@ -1,18 +1,4 @@
 {
-  "2026-10-10": [
-    "health_15.jpg",
-    "health_16.jpg",
-    "health_17.jpg",
-    "skin_05.jpg",
-    "skin_09.jpg",
-    "skin_10.jpg",
-    "skin_11.jpg",
-    "sleep_02.jpg",
-    "tech_05.jpg",
-    "tech_15.jpg",
-    "tech_30.jpg",
-    "tired_01.jpg"
-  ],
   "2026-10-11": [
     "health_05.jpg",
     "health_19.jpg",
@@ -784,5 +770,18 @@
     "tech_28.jpg",
     "tech_29.jpg",
     "tech_30.jpg"
+  ],
+  "2026-12-10": [
+    "exercise_14.jpg",
+    "exercise_15.jpg",
+    "health_01.jpg",
+    "health_08.jpg",
+    "health_16.jpg",
+    "health_19.jpg",
+    "tech_07.jpg",
+    "tech_10.jpg",
+    "tech_14.jpg",
+    "tech_19.jpg",
+    "tech_24.jpg"
   ]
 }
