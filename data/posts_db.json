@@ -15408,5 +15408,56 @@
     "coupang_clicks": 0,
     "adsense_impressions": 0,
     "estimated_revenue": 0.0
+  },
+  {
+    "id": 590,
+    "title": "건강 영양제 추천 실패율 0%로 바꾸는 선택 방법",
+    "keyword": "건강 영양제 추천",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "건강영양제추천",
+      "영양제선택법",
+      "만성피로극복",
+      "홈케어루틴",
+      "건강관리",
+      "홈플래닛체중계",
+      "코멧요가매트",
+      "직장인건강",
+      "영양제효과"
+    ],
+    "coupang_products": 3,
+    "adsense_slots": 3,
+    "created_at": "2026-12-16 18:44",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
+  },
+  {
+    "id": 591,
+    "title": "지중해식 식단이 비만 예방에 미치는 영향 3가지 성공 비결",
+    "keyword": "지중해식 식단이 비만 예방에 미치는 영향 3가지",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "지중해식식단",
+      "비만예방",
+      "식단관리",
+      "체중감량후기",
+      "다이어트식단",
+      "건강한식습관",
+      "올리브오일효능",
+      "체지방감량"
+    ],
+    "coupang_products": 0,
+    "adsense_slots": 3,
+    "created_at": "2026-12-16 18:44",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
   }
 ]
