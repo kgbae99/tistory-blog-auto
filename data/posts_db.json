@@ -15509,5 +15509,55 @@
     "coupang_clicks": 0,
     "adsense_impressions": 0,
     "estimated_revenue": 0.0
+  },
+  {
+    "id": 594,
+    "title": "건강 영양제 추천 3가지로 2주 만에 활력 찾은 후기",
+    "keyword": "건강 영양제 추천",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "건강영양제추천",
+      "만성피로극복",
+      "영양제섭취방법",
+      "홈케어루틴",
+      "가정용체중계",
+      "요가매트추천",
+      "활력찾기",
+      "건강관리비법"
+    ],
+    "coupang_products": 3,
+    "adsense_slots": 3,
+    "created_at": "2026-12-19 10:04",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
+  },
+  {
+    "id": 595,
+    "title": "노화 방지 3배 빨라지는 자외선 차단제가 피부 건강에 미치는 영향 5가지 이유",
+    "keyword": "자외선 차단제가 피부 건강에 미치는 영향 5가지",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "자외선차단제효과",
+      "피부노화방지",
+      "기미예방",
+      "피부장벽보호",
+      "광노화",
+      "썬크림추천",
+      "피부건강관리",
+      "속건조개선"
+    ],
+    "coupang_products": 0,
+    "adsense_slots": 3,
+    "created_at": "2026-12-19 10:05",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
   }
 ]
