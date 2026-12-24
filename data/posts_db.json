@@ -15763,5 +15763,57 @@
     "coupang_clicks": 0,
     "adsense_impressions": 0,
     "estimated_revenue": 0.0
+  },
+  {
+    "id": 604,
+    "title": "30대 직장인 홈트레이닝 기구 추천 후기 3가지",
+    "keyword": "30대 직장인을 위한 홈트레이닝 기구 추천 후기",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "홈트레이닝",
+      "직장인운동",
+      "30대건강",
+      "홈트기구추천",
+      "직장인체력관리",
+      "오메가3",
+      "티백추천",
+      "건강관리루틴",
+      "홈트후기",
+      "직장인웰빙"
+    ],
+    "coupang_products": 3,
+    "adsense_slots": 3,
+    "created_at": "2026-12-24 11:19",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
+  },
+  {
+    "id": 605,
+    "title": "스트레칭이 운동 효과를 높이는 3가지 이유와 실천 후기",
+    "keyword": "스트레칭이 운동 효과를 높이는 3가지 이유",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "스트레칭",
+      "운동효과",
+      "유연성",
+      "가동범위",
+      "근비대",
+      "준비운동",
+      "홈트레이닝",
+      "건강관리"
+    ],
+    "coupang_products": 0,
+    "adsense_slots": 3,
+    "created_at": "2026-12-24 11:20",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
   }
 ]
