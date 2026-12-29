@@ -15916,5 +15916,55 @@
     "coupang_clicks": 0,
     "adsense_impressions": 0,
     "estimated_revenue": 0.0
+  },
+  {
+    "id": 610,
+    "title": "3개월 먹어봤더니 두통 완화에 효과적인 영양제 후기",
+    "keyword": "3개월 먹어봤더니 두통 완화에 효과적인 영양제 후기",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "두통완화",
+      "편두통영양제",
+      "3개월후기",
+      "마그네슘추천",
+      "두통원인",
+      "건강기능식품",
+      "내돈내산",
+      "활력비타민"
+    ],
+    "coupang_products": 3,
+    "adsense_slots": 3,
+    "created_at": "2026-12-29 13:09",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
+  },
+  {
+    "id": 611,
+    "title": "만성 소화불량 원인 5가지와 2주 만에 속 편해진 방법",
+    "keyword": "소화불량 원인 5가지와 해결 방법",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "소화불량원인",
+      "만성소화불량",
+      "속더부룩함",
+      "위장장애",
+      "소화제내성",
+      "속쓰림해결",
+      "위산분비",
+      "건강관리"
+    ],
+    "coupang_products": 0,
+    "adsense_slots": 3,
+    "created_at": "2026-12-29 13:10",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
   }
 ]
