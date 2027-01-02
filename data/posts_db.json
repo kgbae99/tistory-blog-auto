@@ -16116,5 +16116,55 @@
     "coupang_clicks": 0,
     "adsense_impressions": 0,
     "estimated_revenue": 0.0
+  },
+  {
+    "id": 618,
+    "title": "50대 여성 피부 보습 제품 추천 비교: 2주 만에 수분 충전한 후기",
+    "keyword": "50대 여성 피부 보습 제품 추천 비교",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "50대여성피부보습",
+      "피부보습제품추천",
+      "50대화장품비교",
+      "속당김해결",
+      "피부장벽강화",
+      "중년여성피부관리",
+      "홈케어방법",
+      "수분충전후기"
+    ],
+    "coupang_products": 3,
+    "adsense_slots": 3,
+    "created_at": "2027-01-02 11:30",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
+  },
+  {
+    "id": 619,
+    "title": "40대 피부 주름 개선 방법 5가지로 탄력 되찾은 후기",
+    "keyword": "주름 개선을 위한 40대 피부 관리 방법 5가지",
+    "url": "",
+    "category": "건강정보",
+    "tags": [
+      "40대피부관리",
+      "주름개선방법",
+      "피부탄력",
+      "레티놀사용법",
+      "안티에이징",
+      "피부장벽보호",
+      "스킨케어루틴",
+      "광노화차단"
+    ],
+    "coupang_products": 0,
+    "adsense_slots": 3,
+    "created_at": "2027-01-02 11:30",
+    "published": false,
+    "views": 0,
+    "coupang_clicks": 0,
+    "adsense_impressions": 0,
+    "estimated_revenue": 0.0
   }
 ]
